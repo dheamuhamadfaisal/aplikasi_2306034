@@ -51,6 +51,7 @@ class HomePage extends StatelessWidget {
                     ],
                   ),
                   ListView(
+                  
                     shrinkWrap: true,
                     children: [
                       Card (
